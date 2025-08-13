@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CRUD_SMSR.Domain": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
